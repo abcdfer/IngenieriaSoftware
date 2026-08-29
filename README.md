@@ -27,19 +27,4 @@ npm run dev
 
 Accede desde tu navegador en: [http://localhost:5173/](http://localhost:5173/)
 
-### Compilación para Producción
-
-Para verificar tipos con TypeScript y construir el paquete optimizado en la carpeta `dist/`:
-
-```bash
-npm run build
-```
-
-### Previsualización de Producción
-
-Para probar localmente los archivos compilados de producción:
-
-```bash
-npm run preview
-```
 
