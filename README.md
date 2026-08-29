@@ -43,8 +43,3 @@ Para probar localmente los archivos compilados de producción:
 npm run preview
 ```
 
-## 👥 Equipo Expositor
-
-- Diaz Dylan
-- Mr.X
-- Vergara Atilio
