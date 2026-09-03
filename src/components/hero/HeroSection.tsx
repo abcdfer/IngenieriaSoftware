@@ -10,7 +10,7 @@ interface HeroSectionProps {
 
 export const HeroSection: React.FC<HeroSectionProps> = ({ onStartExploring, onOpenTeam }) => {
   return (
-    <section className="relative min-h-[92vh] flex flex-col justify-between py-12 px-4 lg:px-8 overflow-hidden w-full">
+    <section className="relative h-screen flex flex-col justify-between pt-20 lg:pt-24 pb-6 px-4 lg:px-8 overflow-hidden w-full">
       <div className="absolute inset-0 pointer-events-none -z-10 overflow-hidden w-full h-full">
         <img
           src="/images/hero-bg.jpg"

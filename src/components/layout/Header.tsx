@@ -17,7 +17,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenTeamModal }) => {
   };
 
   return (
-    <header className="w-full bg-transparent max-w-7xl mx-auto px-4 lg:px-8 py-6 z-50">
+    <header className="absolute top-0 left-0 right-0 w-full bg-transparent max-w-7xl mx-auto px-4 lg:px-8 py-6 z-50">
       <div className="flex items-center justify-between gap-6">
         <div className="flex items-center gap-3.5 cursor-pointer" onClick={handleScrollToHome}>
           <div className="w-10 h-10 rounded-full bg-[#3DA9FC]/15 border border-[#3DA9FC]/35 flex items-center justify-center text-[#3DA9FC] shadow-md shadow-[#3DA9FC]/10">

@@ -26,6 +26,14 @@ export interface Milestone {
   codeSnippet?: CodeSnippet;
   imageUrl: string;
   impactScore: number;
+  // Extended technical report fields
+  technicalDeepDive?: string;
+  industryImpact?: string;
+  beforeAfter?: { before: string; after: string };
+  relatedTech?: string[];
+  metrics?: { label: string; value: string }[];
+  realWorldCases?: string[];
+  legacy?: string;
 }
 
 export interface Presenter {
